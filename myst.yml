@@ -1,0 +1,75 @@
+version: 1
+project:
+  title: Desmond Lartey
+  description: Personal website of Desmond Lartey, PhD researcher in Geography at Mary Immaculate College, working on GIS, remote sensing, climate resilience, land use change and biodiversity conservation.
+  thumbnail: pages/images/profile.webp
+  # authors:   (uncommenting this shows a byline at the top of every page)
+  #   - name: Desmond Lartey
+  #     orcid: 0009-0008-8855-6391
+  copyright: '2026'
+  keywords:
+    - GIS
+    - Remote Sensing
+    - GeoAI
+    - Climate Adaptation
+    - Land Use Change
+    - Spatial Planning
+  github: desmond-lartey/desmond-portfolio
+  exclude:
+    - _build
+    - Thumbs.db
+    - .DS_Store
+    - '**.ipynb_checkpoints'
+    - cv.typ
+    - cv.pdf
+    - generate_cv.py
+    - generate_rss.py
+    - inject_comments.py
+    - rss.xml
+    - atom.xml
+    - fonts/**
+    - CONDUCT.md
+    - CONTRIBUTING.md
+    - README.md
+    - NOTES.md
+  toc:
+    - file: index.md
+    - file: pages/about.md
+    - file: pages/projects.md
+    - file: pages/research.md
+    - file: pages/software.md
+    - file: pages/gallery.md
+    - file: pages/teaching.md
+    - file: pages/talks.md
+    - file: pages/awards.md
+    - file: pages/services.md
+    - file: pages/contact.md
+    - file: pages/news.md
+    - file: pages/blog.md
+    - pattern: blog/*.md
+      hidden: true
+site:
+  options:
+    logo: logo.png
+    logo_dark: logo.png
+    logo_text: Desmond Lartey
+    favicon: fav.ico
+    style: custom.css
+    # analytics_google: G-XXXXXXXXXX
+    folders: true
+  actions:
+    - title: RSS
+      url: https://desmond-lartey.github.io/desmond-portfolio/rss.xml
+  template: book-theme
+  parts:
+    primary_sidebar_footer: ''
+    footer: |
+      [Desmond Lartey](pages/about.md) |
+      [CV (PDF)](cv.pdf) |
+      [GitHub](https://github.com/desmond-lartey) |
+      [LinkedIn](https://www.linkedin.com/in/desmond-lartey/) |
+      [Google Scholar](https://scholar.google.com/citations?user=NJuroh8AAAAJ&hl=en) |
+      [ORCID](https://orcid.org/0009-0008-8855-6391) |
+      [YouTube](https://www.youtube.com/@desmondlartey31) |
+      [Medium](https://medium.com/@larteydesmond3) |
+      [Twitter](https://twitter.com/Desmondlartey17)
