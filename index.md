@@ -20,7 +20,7 @@ thumbnail: pages/images/profile.webp
 :::{grid-item}
 :columns: 12 12 8 8
 
-**PhD Researcher (Geography)** | **Geospatial Scientist** | **Spatial Planner**
+**Researcher (Geography)** | **Geospatial Scientist** | **Spatial Planner**
 
 [Department of Geography](https://www.mic.ul.ie/), Mary Immaculate College, Limerick, Ireland
 
@@ -136,6 +136,6 @@ Conferences and workshops across Europe
 - **2026-10** - Co-authored "Mapping urban heat dynamics in Sub-Saharan Africa" in *African Geographical Review* ([paper](https://doi.org/10.1080/19376812.2026.2742326))
 - **2026-09** - Published "Fire, Land Use and Climate Interactions" on fire regimes in West African conservation landscapes in *Tropical Conservation Science* ([paper](https://doi.org/10.1177/19400829261486748))
 - **2026-06** - Published "Governing with artificial intelligence" in *Technology in Society* ([paper](https://doi.org/10.1016/j.techsoc.2026.103321))
-- **2026-03** - Started a PhD in Geography (Land System Science & Biodiversity) at Mary Immaculate College, Limerick
+
 
 [See all news →](pages/news.md)

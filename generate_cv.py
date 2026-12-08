@@ -286,7 +286,7 @@ def gen_preamble():
     github: "desmond-lartey",
     address: "Department of Geography, Mary Immaculate College, Limerick, Ireland",
     positions: (
-      "PhD Researcher (Geography)",
+      "Researcher (Geography)",
       "Geospatial Scientist",
     ),
     custom: (

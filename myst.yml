@@ -1,7 +1,7 @@
 version: 1
 project:
   title: Desmond Lartey
-  description: Personal website of Desmond Lartey, PhD researcher in Geography at Mary Immaculate College, working on GIS, remote sensing, climate resilience, land use change and biodiversity conservation.
+  description: Personal website of Desmond Lartey, researcher in Geography at Mary Immaculate College, working on GIS, remote sensing, climate resilience, land use change and biodiversity conservation.
   thumbnail: pages/images/profile.webp
   # authors:   (uncommenting this shows a byline at the top of every page)
   #   - name: Desmond Lartey

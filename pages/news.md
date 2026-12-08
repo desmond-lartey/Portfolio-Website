@@ -21,7 +21,7 @@ A running log of projects, publications and milestones, organised by year. The c
 - **2026-09** - Published "Fire, Land Use and Climate Interactions" in *Tropical Conservation Science* ([paper](https://doi.org/10.1177/19400829261486748))
 - **2026** - Co-authored "Insecticide use and shade management shape scale-dependent effects of landscape composition on coffee berry borer and its natural enemies" in *Agriculture, Ecosystems & Environment* ([paper](https://doi.org/10.1016/j.agee.2026.110784))
 - **2026-06** - Published "Governing with artificial intelligence" in *Technology in Society* ([paper](https://doi.org/10.1016/j.techsoc.2026.103321))
-- **2026-03** - Started a PhD in Geography (Land System Science & Biodiversity) at Mary Immaculate College, Limerick
+
 
 :::
 

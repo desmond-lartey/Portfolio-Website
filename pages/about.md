@@ -17,7 +17,7 @@ keywords:
 
 Desmond Lartey is a researcher working at the nexus of climate resilience, environmental change and spatial decision support. His research develops scientific and policy-relevant approaches for understanding climate risks, landscape transformation and nature-based adaptation, particularly in data-limited regions. He integrates geospatial analysis, climate data evaluation, socio-ecological modelling and GIS-based decision-support tools to produce evidence for both research and real-world decision-making.
 
-His current research, as a PhD researcher in Geography at Mary Immaculate College (Limerick, Ireland), advances frameworks that connect climate product evaluation to decision-relevant guidance, especially where uncertainty in climate datasets strongly affects risk assessments, early warning systems and adaptation planning. He also investigates land use dynamics and socio-ecological drivers in protected landscapes to support climate-resilient conservation and adaptive management.
+His current research, in Geography and climate science, advances frameworks that connect climate product evaluation to decision-relevant guidance, especially where uncertainty in climate datasets strongly affects risk assessments, early warning systems and adaptation planning. He also investigates land use dynamics and socio-ecological drivers in protected landscapes to support climate-resilient conservation and adaptive management.
 
 :::
 
@@ -53,7 +53,7 @@ Desmond's previous roles include researcher positions at Deltares, Wageningen Un
 
 | Period | Position |
 |--------|----------|
-| 2026--present | PhD Researcher (Geography), Mary Immaculate College, Limerick, Ireland |
+| 2026--present | Researcher (Geography), Mary Immaculate College, Limerick, Ireland |
 | 2025--2026 | Expert Reviewer, IPCC Special Report on Climate Change and Cities |
 | 2024--2025 | Project Researcher / Advisor (Ecosystem Services & Sediment Dynamics), Deltares, Delft, Netherlands |
 | 2023--2026 | Researcher, International School for Social and Business Studies (ISSBS), Celje, Slovenia |
