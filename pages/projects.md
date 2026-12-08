@@ -52,7 +52,7 @@ Description of the project.
 :::{grid-item}
 :columns: 12 12 8 8
 
-**2026** · [Portal & community](https://community.ghanaopendata.com/) · [GitHub](https://github.com/desmond-lartey/ghana-open-data-community)
+**2026** · [Portal & community](https://www.ghanaopendata.com/) · [GitHub](https://github.com/desmond-lartey/ghana-open-data-community)
 
 An independent, open-source data infrastructure for Ghana: a data browser with boundaries, national statistics, satellite layers and community datasets (each with licence and source); national indicators compared with neighbouring countries (World Bank, IMF); profiles of all 16 regions and 260 districts; a desktop-style GIS workspace in the browser; Earth Engine layers for land cover, elevation, rainfall and population; an in-browser SQL Data Lab; and a reviewed form for sharing data from articles, surveys and reports. Version 1.1.0 was released in December 2026.
 
@@ -65,15 +65,15 @@ An independent, open-source data infrastructure for Ghana: a data browser with b
 ---
 
 (biodiversity-west-africa)=
-## PhD: Climate, Land Use and Biodiversity Conservation
+## Climate, Land Use and Biodiversity Conservation
 
 **2026--present** · Mary Immaculate College, Limerick · [Irish Research Council (SAVANA)](https://desmond-lartey.github.io/savana/)
 
-This PhD research (Land System Science & Biodiversity) explores how climate change and land-use dynamics interact, and how understanding these processes can improve conservation and biodiversity management across conservation landscapes in West Africa. It focuses on climate products and their uncertainty, land-use change patterns and ecosystem responses, to support climate-resilient landscape planning and conservation strategies.
+This research (Land System Science & Biodiversity) explores how climate change and land-use dynamics interact, and how understanding these processes can improve conservation and biodiversity management across conservation landscapes in West Africa. It focuses on climate products and their uncertainty, land-use change patterns and ecosystem responses, to support climate-resilient landscape planning and conservation strategies.
 
 The project integrates geospatial analysis, climate data evaluation and policy assessment, working with experts and regional stakeholders on science-based approaches for climate-resilient land management, habitat protection and biodiversity restoration.
 
-**Supervisors:** Prof. Paul Aplin, Dr. Esther Amoako
+**Mentors:** Prof. Paul Aplin, Dr. Esther Amoako
 
 [Project site →](https://desmond-lartey.github.io/savana/)
 

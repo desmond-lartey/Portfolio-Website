@@ -1,6 +1,6 @@
 # Desmond Lartey
 
-PhD Researcher in Geography at Mary Immaculate College, Limerick. I work on GIS, remote sensing, climate resilience, land use change and biodiversity conservation.
+Researcher in Geography and climate science. I work on GIS, remote sensing, climate resilience, land use mapping, change detection and biodiversity conservation.
 
 **Website:** <https://desmond-lartey.github.io/desmond-portfolio>
 
