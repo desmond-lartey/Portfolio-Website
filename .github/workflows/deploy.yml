@@ -4,6 +4,11 @@ on:
   push:
     branches:
       - main
+  # Rebuild daily so citation, GitHub and YouTube badges stay current
+  schedule:
+    - cron: '17 4 * * *'
+  # Allow manual runs from the Actions tab
+  workflow_dispatch:
 
 # Sets permissions of the GITHUB_TOKEN to allow deployment to GitHub Pages
 permissions:
@@ -43,27 +48,6 @@ jobs:
       - name: Install MyST Markdown
         run: npm install -g mystmd
 
-      - name: Setup Typst
-        uses: typst-community/setup-typst@v5
-
-      - name: Download fonts
-        run: |
-          mkdir -p fonts
-          # Source Sans Pro (body font)
-          curl -sL "https://github.com/adobe-fonts/source-sans-pro/releases/download/3.006R/source-sans-pro-3.006R.zip" -o source-sans-pro.zip
-          unzip -o source-sans-pro.zip -d /tmp/ssp
-          cp /tmp/ssp/source-sans-pro-3.006R/OTF/*.otf fonts/
-          # Font Awesome 6 (icons)
-          curl -sL "https://use.fontawesome.com/releases/v6.7.2/fontawesome-free-6.7.2-desktop.zip" -o fa.zip
-          unzip -o fa.zip -d /tmp/fa
-          cp /tmp/fa/fontawesome-free-6.7.2-desktop/otfs/*.otf fonts/
-
-      - name: Generate CV Typst source
-        run: python generate_cv.py
-
-      - name: Compile CV PDF
-        run: typst compile cv.typ cv.pdf --font-path ./fonts --ignore-system-fonts
-
       - name: Build HTML Assets
         # Remove BASE_URL if using a custom domain (CNAME)
         env:
@@ -73,23 +57,18 @@ jobs:
       - name: Generate RSS and Atom feeds
         run: python generate_rss.py
 
-      # TODO: Update the URL below with your custom domain
       - name: Rewrite localhost URLs in sitemap
         run: |
           if [ -f ./_build/html/sitemap.xml ]; then
-            sed -i 's|http://localhost:[0-9]*|https://desmond-lartey.github.io/desmond-portfolio|g' ./_build/html/sitemap.xml
+            sed -i 's|http://localhost:[0-9]*|https://desmond-lartey.github.io/Portfolio-Website|g' ./_build/html/sitemap.xml
           fi
 
       # Blog comments: enable after setting your Giscus IDs in inject_comments.py (see README)
       # - name: Inject Giscus comments into blog posts
       #   run: python inject_comments.py
 
-      - name: Copy static files and rewrite CV URL to stable path
-        run: |
-          cp CNAME ./_build/html/ 2>/dev/null || true
-          cp cv.pdf ./_build/html/cv.pdf
-          # Rewrite hashed CV URL to stable /cv.pdf path
-          find ./_build/html -name "*.html" -exec sed -i 's|/build/cv-[a-f0-9]\{20,\}\.pdf|/cv.pdf|g' {} \;
+      - name: Copy static files
+        run: cp CNAME ./_build/html/ 2>/dev/null || true
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v5

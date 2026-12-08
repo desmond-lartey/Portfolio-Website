@@ -18,7 +18,7 @@ import yaml
 from feedgen.feed import FeedGenerator
 
 # TODO: Update these with your site details
-SITE_URL = "https://desmond-lartey.github.io/desmond-portfolio"
+SITE_URL = "https://desmond-lartey.github.io/Portfolio-Website"
 SITE_TITLE = "Desmond Lartey's Blog"
 SITE_SUBTITLE = "Notes on GIS, remote sensing, climate adaptation and spatial planning."
 AUTHOR = {"name": "Desmond Lartey", "email": "larteydesmond3@gmail.com"}

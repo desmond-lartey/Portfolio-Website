@@ -86,7 +86,7 @@ GISCUS_SNIPPET = """
 
     var s = document.createElement('script');
     s.src = 'https://giscus.app/client.js';
-    s.setAttribute('data-repo', 'desmond-lartey/desmond-portfolio');           // TODO: Update
+    s.setAttribute('data-repo', 'desmond-lartey/Portfolio-Website');           // TODO: Update
     s.setAttribute('data-repo-id', 'R_kgDOR-orJg');         // TODO: Update
     s.setAttribute('data-category', 'General');              // TODO: Update
     s.setAttribute('data-category-id', 'DIC_kwDOR-orJs4C6gKZ');   // TODO: Update

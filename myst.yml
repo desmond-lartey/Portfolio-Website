@@ -14,14 +14,13 @@ project:
     - Climate Adaptation
     - Land Use Change
     - Spatial Planning
-  github: desmond-lartey/desmond-portfolio
+  github: desmond-lartey/Portfolio-Website
   exclude:
     - _build
     - Thumbs.db
     - .DS_Store
     - '**.ipynb_checkpoints'
     - cv.typ
-    - cv.pdf
     - generate_cv.py
     - generate_rss.py
     - inject_comments.py
@@ -59,13 +58,12 @@ site:
     folders: true
   actions:
     - title: RSS
-      url: https://desmond-lartey.github.io/desmond-portfolio/rss.xml
+      url: https://desmond-lartey.github.io/Portfolio-Website/rss.xml
   template: book-theme
   parts:
     primary_sidebar_footer: ''
     footer: |
       [Desmond Lartey](pages/about.md) |
-      [CV (PDF)](cv.pdf) |
       [GitHub](https://github.com/desmond-lartey) |
       [LinkedIn](https://www.linkedin.com/in/desmond-lartey/) |
       [Google Scholar](https://scholar.google.com/citations?user=NJuroh8AAAAJ&hl=en) |

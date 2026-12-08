@@ -40,12 +40,9 @@ Desmond's previous roles include researcher positions at Deltares, Wageningen Un
 
 | Year | Degree | Institution | Dissertation/Thesis |
 |------|--------|-------------|---------------------|
-| 2026--present | Geography (Land System Science & Biodiversity) | Mary Immaculate College, Limerick, Ireland | |
 | 2023 | **PgC** in Geographic Information Science | Vrije Universiteit Amsterdam, Netherlands | |
 | 2021 | **M.Sc.** in Landscape Architecture and Planning | Wageningen University & Research, Netherlands | *Government or Governance? Effective spatial and landscape development from developed and developing world perspectives*; *Wildfire monitoring in ecological landscapes with GIS and remote sensing* |
 | 2018 | **B.Sc.** in Human Settlement and Planning | Kwame Nkrumah University of Science and Technology (KNUST), Ghana | |
-
-<!-- TODO: add your PhD thesis title in the empty cell when it is set -->
 
 ---
 

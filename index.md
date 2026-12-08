@@ -28,7 +28,7 @@ thumbnail: pages/images/profile.webp
 
 **Research Interests:** Land System Science, Biodiversity Conservation, Fire Regimes, Climate Risk & Climate Product Evaluation, Nature-Based Solutions, Remote Sensing & GeoAI, Active Mobility, AI in Urban Planning & Governance
 
-**Academic:** [CV (PDF)](cv.pdf) · [Google Scholar](https://scholar.google.com/citations?user=NJuroh8AAAAJ&hl=en) · [ORCID](https://orcid.org/0009-0008-8855-6391) · [Scopus](https://www.scopus.com/authid/detail.uri?authorId=58739896800) · [OpenAlex](https://openalex.org/A5093403859)
+**Academic:** [Google Scholar](https://scholar.google.com/citations?user=NJuroh8AAAAJ&hl=en) · [ORCID](https://orcid.org/0009-0008-8855-6391) · [Scopus](https://www.scopus.com/authid/detail.uri?authorId=58739896800) · [OpenAlex](https://openalex.org/A5093403859)
 
 **Code & Media:** [GitHub](https://github.com/desmond-lartey) · [YouTube](https://www.youtube.com/@desmondlartey31) · [Medium](https://medium.com/@larteydesmond3) · [Ghana Open Data](https://community.ghanaopendata.com/)
 

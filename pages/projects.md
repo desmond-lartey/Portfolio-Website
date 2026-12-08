@@ -267,7 +267,7 @@ Three machine learning algorithms (Random Forest, Support Vector Machine and Min
 ---
 
 (coffee-biocontrol)=
-## Modelling Conservation Biocontrol and Land Use (PhD collaboration)
+## Modelling Conservation Biocontrol and Land Use
 
 ::::{grid} 1 1 2 2
 :::{grid-item}

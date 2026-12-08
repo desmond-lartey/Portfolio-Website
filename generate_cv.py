@@ -282,7 +282,7 @@ def gen_preamble():
     lastname: "Lartey",
     email: "larteydesmond3@gmail.com",
     phone: "(+31) 645-313-628",
-    homepage: "https://desmond-lartey.github.io/desmond-portfolio",
+    homepage: "https://desmond-lartey.github.io/Portfolio-Website",
     github: "desmond-lartey",
     address: "Department of Geography, Mary Immaculate College, Limerick, Ireland",
     positions: (
