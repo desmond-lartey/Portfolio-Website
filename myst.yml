@@ -24,6 +24,8 @@ project:
     - generate_cv.py
     - generate_rss.py
     - inject_comments.py
+    - inject_visitors.py
+    - update_youtube.py
     - rss.xml
     - atom.xml
     - fonts/**

@@ -82,11 +82,7 @@ D. Flores, **D. Lartey**, L. Fleming, D. Ferreira (2025). *Wildfire management i
 
 ---
 
-## Preprints & Theses
-
-**D. Lartey**, A. B. N'Dri, E. E. Amoako, E. A. Lawer, H. Issifu, N. Tsendbazar, G. Ametsitsi, T. Janssen, K. A. Sylvie, E. Veenendaal (2025). "What is driving fire regimes in conservational landscapes? A spatio-temporal analysis of West African Protected Landscapes." *Research Square* (preprint). [https://doi.org/10.21203/rs.3.rs-7292536/v1](https://doi.org/10.21203/rs.3.rs-7292536/v1)
-
-**D. Lartey**, M. A. Glaser (2023). "Towards a Sustainable Transport System: Exploring Capacity Building for Active Travel in Africa." *Preprints.org*. [https://doi.org/10.20944/preprints202312.2262.v1](https://doi.org/10.20944/preprints202312.2262.v1)
+## Theses
 
 **D. Lartey** (2021). *Government or Governance? Understanding the influence of key principles for effective spatial and landscape development from developed and developing world perspective*. M.Sc. thesis, Wageningen University & Research.
 

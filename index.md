@@ -38,7 +38,7 @@ thumbnail: pages/images/profile.webp
 [![h-index](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.openalex.org%2Fauthors%2Forcid%3A0009-0008-8855-6391&query=%24.summary_stats.h_index&label=h-index&color=1f5f8b)](https://openalex.org/A5093403859)
 [![GitHub followers](https://img.shields.io/github/followers/desmond-lartey?label=followers&logo=github&color=333)](https://github.com/desmond-lartey)
 [![GitHub stars](https://img.shields.io/github/stars/desmond-lartey?affiliations=OWNER&label=stars&logo=github&color=333)](https://github.com/desmond-lartey?tab=repositories)
-[![YouTube](https://img.shields.io/youtube/channel/subscribers/UCm-WPV54yvj0e6iudvqd2Ug?label=subscribers&logo=youtube&color=c4302b)](https://www.youtube.com/@desmondlartey31)
+[![YouTube](https://img.shields.io/badge/YouTube-subscribe-c4302b?logo=youtube)](https://www.youtube.com/@desmondlartey31)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-connect-0a66c2?logo=linkedin)](https://www.linkedin.com/in/desmond-lartey/)
 
 :::
